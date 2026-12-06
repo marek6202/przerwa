@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Przerwa techniczna | mp62.de</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+        }
+        body {
+            background-color: #0f1115;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .card {
+            background-color: #181b21;
+            border: 1px solid #2d333f;
+            border-radius: 16px;
+            padding: 40px 30px;
+            max-width: 480px;
+            width: 100%;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+        }
+        .status-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background-color: rgba(245, 158, 11, 0.15);
+            color: #fbbf24;
+            padding: 6px 14px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+        .dot {
+            width: 8px;
+            height: 8px;
+            background-color: #fbbf24;
+            border-radius: 50%;
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { opacity: 1; }
+            50% { opacity: 0.3; }
+            100% { opacity: 1; }
+        }
+        h1 {
+            font-size: 1.75rem;
+            margin-bottom: 12px;
+            color: #ffffff;
+        }
+        p {
+            color: #94a3b8;
+            line-height: 1.6;
+            margin-bottom: 28px;
+            font-size: 0.95rem;
+        }
+        .discord-btn {
+            display: inline-block;
+            background-color: #5865F2;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            padding: 12px 24px;
+            border-radius: 8px;
+            transition: background-color 0.2s;
+            width: 100%;
+        }
+        .discord-btn:hover {
+            background-color: #4752C4;
+        }
+        .footer {
+            margin-top: 24px;
+            font-size: 0.8rem;
+            color: #64748b;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <div class="status-badge">
+            <span class="dot"></span>
+            Prace konserwacyjne
+        </div>
+        <h1>Przerwa techniczna</h1>
+        <p>
+            Serwer jest obecnie tymczasowo wyłączony w celu przeprowadzenia prac technicznych lub aktualizacji. Wrócimy tak szybko, jak to możliwe!
+        </p>
+        <!-- Wklej poniżej swój link zaproszenia na serwer Discord -->
+  <!--   <a href="https://discord.gg/TWOJ_KOD_ZAPROSZENIA" target="_blank" class="discord-btn">
+            Dołącz na nasz Discord po więcej info
+        </a> -->
+        <div class="footer">
+            mp62.de &bull; Status serwera
+        </div>
+    </div>
+</body>
+</html>
